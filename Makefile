@@ -88,6 +88,9 @@ lint/all: lint/markdown lint/yaml lint/json test/styling test/static
 test/static: dependencies
 	${NPM} run lint
 
+test/security: dependencies
+	${NPM} run security:audit
+
 test/styling: dependencies
 	${NPM} run style:check
 
