@@ -1,4 +1,4 @@
-ARG BASE_IMAGE=node:26.14.0-alpine3.24
+ARG BASE_IMAGE=node:26.15.0-alpine3.24
 
 ###############################################################################
 FROM ${BASE_IMAGE} AS base
