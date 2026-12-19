@@ -42,7 +42,7 @@
   "overrides": {
     "@babel/core": "^7.29.1",
     "eslint": "$eslint",
-    "glob": "15.0.8",
+    "glob": "15.0.9",
     "minimatch": "11.0.18"
   },
   "dependencies": {
