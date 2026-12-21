@@ -43,7 +43,7 @@
     "@babel/core": "^7.29.1",
     "eslint": "$eslint",
     "glob": "15.0.9",
-    "minimatch": "11.0.19"
+    "minimatch": "11.0.20"
   },
   "dependencies": {
     "pino": "^10.1.0",
